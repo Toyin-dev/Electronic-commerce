@@ -1,0 +1,17 @@
+# Python virtual environments
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.Python
+env/
+ENV/
+.build/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.dist-info/
+*.egg
+*.whl
+
